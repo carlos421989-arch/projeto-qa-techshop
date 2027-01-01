@@ -29,3 +29,6 @@ A **TechShop v1.0** é uma aplicação web de e-commerce composta por:
 - **Técnicas aplicadas:** *Shift-Left*, Partição de Equivalência, Análise de Valor-Limite (BVA), BDD/Gherkin, Teste Exploratório baseado em sessão (SBTM) e Matriz Severidade × Prioridade.
 
 **Próximo passo:** automatizar estes testes.
+
+
+**Por onde começar:** leia primeiro os bugs, no arquivo 04.
