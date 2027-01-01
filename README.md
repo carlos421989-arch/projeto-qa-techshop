@@ -27,3 +27,5 @@ A **TechShop v1.0** é uma aplicação web de e-commerce composta por:
 - **Defeitos encontrados na sessão exploratória:** `6` (incluindo falha crítica de segurança no login sem senha)
 - **Decisão recomendada de Release:** **NO-GO** até correção dos bloqueadores (autenticação sem senha, subtotal/quantidade negativa e aprovação de cupom expirado/checkout vazio)
 - **Técnicas aplicadas:** *Shift-Left*, Partição de Equivalência, Análise de Valor-Limite (BVA), BDD/Gherkin, Teste Exploratório baseado em sessão (SBTM) e Matriz Severidade × Prioridade.
+
+**Próximo passo:** automatizar estes testes.
